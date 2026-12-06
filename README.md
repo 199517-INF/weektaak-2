@@ -954,4 +954,23 @@ Geen websitebestanden gewijzigd.
 Linkjes proberen toe te voegen - testen en fixen
 
 </details>
+
+<details>
+<summary>06-12-2026 23:43:07 (UTC+01:00) | Run | 199517-INF | 2 gewijzigde bestanden (+1/−1)</summary>
+
+- **Uitgevoerd door:** 199517-INF
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [4becdd98c2170ddb183cffbd8f3199a1593cf9ac](https://github.com/199517-INF/weektaak-2/commit/4becdd98c2170ddb183cffbd8f3199a1593cf9ac)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Veelgesteldevragen.html | Aangepast | 1 | 0 |
+| Waterpolo.html | Aangepast | 0 | 1 |
+
+**Verwachting voor Run**
+
+Linkjes proberen toe te voegen - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
