@@ -11,5 +11,9 @@ background-color:rgb(179, 223, 250)}
     Nav {
       background: rgb(225, 246, 253);
       font-size: 20px
+    
     }
+a:link{
+  color: #5aa4ff
+}
 
