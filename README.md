@@ -1660,4 +1660,22 @@ CSS uitprobeersels - testen en fixen
 menu linkjes overal
 
 </details>
+
+<details>
+<summary>07-12-2026 11:51:11 (UTC+01:00) | Run | 199517-INF | 1 gewijzigde bestanden (+3/−2)</summary>
+
+- **Uitgevoerd door:** 199517-INF
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [f49a924c66a83b7b00a8e41a90f4180a568d9a97](https://github.com/199517-INF/weektaak-2/commit/f49a924c66a83b7b00a8e41a90f4180a568d9a97)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Veelgesteldevragen.html | Aangepast | 3 | 2 |
+
+**Verwachting voor Run**
+
+menu linkjes overal - testen en fixen
+
+</details>
 <!-- arhc-weblab:log:end -->
