@@ -2,3 +2,6 @@ body {
   font-family: Comic sans MS , cursive;
   margin: 2rem;
 background-color:rgb(179, 223, 250)}
+   nav ul li {
+        list-style-type: none;
+    }
