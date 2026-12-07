@@ -16,4 +16,6 @@ background-color:rgb(179, 223, 250)}
 a:link{
   color: #5aa4ff
 }
-
+a:hover{
+  color: #d2e5f9
+}
