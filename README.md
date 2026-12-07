@@ -1641,4 +1641,23 @@ CSS uitprobeersels - testen en fixen
 CSS uitprobeersels - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 11:49:14 (UTC+01:00) | Run | 199517-INF | 2 gewijzigde bestanden (+14/−0)</summary>
+
+- **Uitgevoerd door:** 199517-INF
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [ad57792338558cf47d2d44962c5b68ea66a0c60a](https://github.com/199517-INF/weektaak-2/commit/ad57792338558cf47d2d44962c5b68ea66a0c60a)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Veelgesteldevragen.html | Aangepast | 7 | 0 |
+| Waterpolo.html | Aangepast | 7 | 0 |
+
+**Verwachting voor Run**
+
+menu linkjes overal
+
+</details>
 <!-- arhc-weblab:log:end -->
